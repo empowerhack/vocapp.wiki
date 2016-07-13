@@ -14,3 +14,7 @@ Domain - data structure & naming
       * field (e.g. Technical writing)
       * source (e.g. link to wikipedia)
 ...
+
+e.g.
+
+![Domain diagram](https://cloud.githubusercontent.com/assets/624760/16794497/f599dfb8-48cf-11e6-8795-eeaa76f3a961.png)
