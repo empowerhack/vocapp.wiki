@@ -3,10 +3,11 @@ Domain - data structure & naming
 ### Glossary
 
 * Term
-   * name 
-   * description
+   * name (e.g. abstract)
+   * description 
+   * field (e.g. Technical writing)
    * languages [one-to-many]
-      * origin (eg. Arabic)
+      * origin (e.g. Arabic)
       * name (eg. translation of the **Term Name** above)
-      * description (eg. translation of the **Term Description** above)
+      * description (e.g. translation of the **Term Description** above)
 ...
