@@ -1,2 +1,4 @@
-Welcome to the vocapp wiki!
 
+### Navigation
+
+* Project Specification by [Phases](https://github.com/empowerhack/vocapp/wiki/Specifications)
