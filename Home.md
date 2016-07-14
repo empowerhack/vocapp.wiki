@@ -4,5 +4,7 @@ Providing technical language support for students starting new courses in a seco
 
 * Challenge [notes](https://github.com/empowerhack/vocapp/wiki/Challenge-notes) from hackathon
 * Project Specification by [Phases](https://github.com/empowerhack/vocapp/wiki/Specifications)
+   * **Current** [Planning](https://github.com/empowerhack/vocapp/wiki/Specification-Planning)
+   * **Next** [Prototype](https://github.com/empowerhack/vocapp/wiki/Specification-Prototype)
 * [Mockups](https://github.com/empowerhack/vocapp/wiki/Mockups)
 * [Domain](https://github.com/empowerhack/vocapp/wiki/Domain)
