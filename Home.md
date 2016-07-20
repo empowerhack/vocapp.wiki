@@ -8,3 +8,5 @@ Providing technical language support for students starting new courses in a seco
    * **Next** [Prototype](https://github.com/empowerhack/vocapp/wiki/Specification-Prototype)
 * [Mockups](https://github.com/empowerhack/vocapp/wiki/Mockups)
 * [Domain](https://github.com/empowerhack/vocapp/wiki/Domain)
+* Meeting notes
+   * [Prototype Dev kick off](https://github.com/empowerhack/vocapp/wiki/Meeting-20th-July-2016)
