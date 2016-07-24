@@ -13,6 +13,7 @@ Attendees: Kim, Victoria, Natsuki
 
 ### Meeting Note: 
 **Wireframe needs**
+
 Must for prototype launch:
 * search (terminology + field of study (optional))
 * search result page (need to be able to see which fields of study the terminology belongs to)
@@ -29,6 +30,8 @@ Note:
 * Arabic is right-to-left language. (Eddie speaks Arabic, so he could help with language)
 * no in-product feedback loop
 
+
 **General Timeline**
+
 Wireframe (desktop and mobile) (End of July?) > Dev work > Ben and his team to put sample contents > Test  / QA > Launch (target: Friday, 2 September 2016) 
 Then Ben's team will run test sessions with refugees to gather feedback. 
