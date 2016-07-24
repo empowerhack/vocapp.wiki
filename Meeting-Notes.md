@@ -1,4 +1,6 @@
-Add new meeting notes at the top of this page. 
+## 28 July 2016?
+Attendees:
+
 
 ## 24 July 2016
 Attendees: Kim, Victoria, Natsuki
