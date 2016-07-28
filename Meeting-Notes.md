@@ -1,5 +1,19 @@
-## 28 July 2016?
-Attendees:
+## 28 July 2016
+Attendees: Kevin, Victoria, Natsuki
+Wireframe (@Victoria) 
+* Could have more hands - will discuss with Natsuki / Kimi to divide tasks
+
+Backend (@Kevin)
+* Hackathon outcome: basic table, handling one word with multiple template, basic search (no elastic search for prototype), oAuth with FB...
+* Next hackathon - next week ?
+Need help with clarifying some requirements - Natsuki will lead discussion 
+* Are we showing definition both in EN / AR? Are they translation of the other?
+* How to add new terms - Actual use cases will be helpful
+* Up - down voting ? (confirm if it's nice-to-have / must-have)
+
+To-do for next hackathon;
+* search - academic field filter (if no terminology is typed but filter is applied, then show all terms in the field) 
+* no result found page 
 
 
 ## 24 July 2016
