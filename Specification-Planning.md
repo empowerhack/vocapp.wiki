@@ -19,6 +19,7 @@ Quora meets wiki - user sourced peer to peer learning network
 
 **Specification**
 * When the filter is used w/o search term, show all terms in the academic field (**TBC**)
+* Academic field filter in English? 
 
 **Out of Scope**
 * Elastic search
