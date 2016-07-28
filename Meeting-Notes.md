@@ -1,5 +1,6 @@
 ## 28 July 2016
 Attendees: Kevin, Victoria, Natsuki
+
 Wireframe (@Victoria) 
 * Could have more hands - will discuss with Natsuki / Kimi to divide tasks
 
