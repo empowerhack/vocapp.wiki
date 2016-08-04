@@ -1,3 +1,15 @@
+## 04 August 2016
+Attendees: Paul, Rhiannon
+Some more questions re: specification
+* Report an issue - should there be categories like spam / duplicate / inaccurate? Logged in users only? 
+* Managing reported issue - what does it look like? who manage? 
+* One definition vs. Multiple definition (e.g. Urban Dictionary, Stack Exchange...); maybe as a part of report an issue flow, users can suggest alternative (e.g. Google Translate) 
+-- Action point: Natsuki to put them in specification discussion doc. Follow up with Ben / Kimi
+
+Wireframe -- Victoria is working on it this weekend 
+
+Demo site: https://vocabulary-app.herokuapp.com/
+
 ## 28 July 2016
 Attendees: Kevin, Victoria, Natsuki
 
