@@ -10,3 +10,7 @@ Providing technical language support for students starting new courses in a seco
 * [Domain](https://github.com/empowerhack/vocapp/wiki/Domain)
 * Meeting notes
    * [Prototype Dev kick off](https://github.com/empowerhack/vocapp/wiki/Meeting-20th-July-2016)
+
+### Project Resources
+* [Google Drive](https://drive.google.com/folderview?id=0B8VRsDVqdX-RTElzUHJNYWxLX00&usp=sharing)
+* [Invision](https://invis.io/XM897JRCA)
