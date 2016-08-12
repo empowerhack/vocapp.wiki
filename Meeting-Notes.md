@@ -1,5 +1,6 @@
 ## 11 August 2016
 Attendees: Paul, Kimi, Ben, Natsuki
+
 No backend hackathon held this week.
 Wireframe by Kimi coming in: https://invis.io/XM897JRCA
 
