@@ -1,3 +1,16 @@
+## 22 August 2016
+Attendees: Paul, Kimi, Ben, Erika, Victoria
+
+* Main functionality completed
+* Frontend/styling development to begin this week to the visual guidelines here: https://invis.io/XM897JRCA
+* Brainstorming on new brand name needed
+* Ben to supply credentials for a super user to Devs
+* Erika/Paul to update readme for 0Auth process
+* Erika/Paul to share a standardised format with Ben for data to seed test db
+* Ben, Devs and Kimi to schedule upcoming time to confirm database structure
+* Teardown to happen wk of 29th to go through all functionality and edge cases in person
+* + drinks. 
+
 ## 11 August 2016
 Attendees: Paul, Kimi, Ben, Natsuki
 
